@@ -1397,12 +1397,12 @@
   dependencies:
     "@netlify/api" "^15.1.6"
 
-"@netlify/api@^15.1.6", "@netlify/api@^15.1.7":
-  version "15.1.7"
-  resolved "https://registry.yarnpkg.com/@netlify/api/-/api-15.1.7.tgz#bf5df4d06a355b239159ef50e30f9bb8110da424"
-  integrity sha512-ktKk+FSVx2lefMnHiGzdghoE9zv8LtYpvtzOTv5tBGTs43KesMEJRcVmrFRo+VMWcN+FKG5K2zNhKLVPmm9hVw==
+"@netlify/api@^15.1.6", "@netlify/api@^15.1.7", "@netlify/api@^15.1.8":
+  version "15.1.8"
+  resolved "https://registry.yarnpkg.com/@netlify/api/-/api-15.1.8.tgz#52f331215ff9637375fac2fd03224c1ef9595b3c"
+  integrity sha512-4aoMblN026ngtUWO67pCBGR5/KLPcEumrDmPy8y9Sk9m3K/8ZvIhsYtbNPLaQh/t88KrMWnftMVRG8gn12NFLw==
   dependencies:
-    "@netlify/open-api" "^2.65.0"
+    "@netlify/open-api" "^3.2.0"
     node-fetch "^3.0.0"
     picoquery "^2.5.0"
 
@@ -1768,10 +1768,10 @@
     "@netlify/local-functions-proxy-win32-ia32" "1.1.1"
     "@netlify/local-functions-proxy-win32-x64" "1.1.1"
 
-"@netlify/open-api@^2.65.0":
-  version "2.65.0"
-  resolved "https://registry.yarnpkg.com/@netlify/open-api/-/open-api-2.65.0.tgz#f0923e3c1955feb0bc62ea4b2a64a48a2c813426"
-  integrity sha512-xgQodcpnNexgLBY6z88jN5j4c3FTx+xboeB//E2MX2vcbrj9WkkX/Mre227q3fb9WQgpEIhB5W4HVVEfJCVFmw==
+"@netlify/open-api@^3.2.0":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@netlify/open-api/-/open-api-3.2.0.tgz#0082ab4dfac124d53461cb0f97d2034fc9c0d201"
+  integrity sha512-ZPl+JI1E/tCnDck57fD1SfDGYoflTkeOpAMe8C8HTJW0KLifjX5C0fDprBhlE5XtC3xvk+s83ELb/3jZSN/Isw==
 
 "@netlify/opentelemetry-utils@^4.0.1":
   version "4.0.1"
@@ -6146,10 +6146,10 @@ lru-cache@^5.1.1:
   dependencies:
     yallist "^3.0.2"
 
-lucide-react@^1.91.0:
-  version "1.91.0"
-  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.91.0.tgz#e6305e5c8a8d5c5e0bde2b2daa7f9a2628644b47"
-  integrity sha512-v8ouIvdloBZ/EMVvyCNvQ9wipkMRlo0XKEotm8cQdquuZOwfhUdh8WFSdCJpejPrFGC6Pjv2PbFajRVH8oZ7Ug==
+lucide-react@^1.94.0:
+  version "1.94.0"
+  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.94.0.tgz#caad09e1a1573d03412303ef6a62585cf6cf78d1"
+  integrity sha512-24k8ZpNKUwjFWDVjNwywaE6Do7tWZNidqAk2oRWxvRd8u6xVOnmrcqUHpnwAJey76Kv3HHGZb0F/doLvuunJSQ==
 
 luxon@^3.7.2:
   version "3.7.2"
@@ -6480,15 +6480,15 @@ negotiator@^1.0.0:
   resolved "https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz"
   integrity sha512-8Ofs/AUQh8MaEcrlq5xOX0CQ9ypTF5dl78mjlMNfOK08fzpgTHQRQPBxcPlEtIw0yRpws+Zo/3r+5WRby7u3Gg==
 
-netlify-cli@^27.29.0:
-  version "27.29.0"
-  resolved "https://registry.yarnpkg.com/netlify-cli/-/netlify-cli-27.29.0.tgz#3fdbc9d58c4b571014c34ccb75b35a3cea478c9e"
-  integrity sha512-dmk5CQa5xm3M2oSveZ03NqXOrh+TxjYq5NZxQBwuHoe8nPxP0Vwy58B4YdN5zTFT/wJdXVnbDHu8S9UXxM7DbQ==
+netlify-cli@^27.31.0:
+  version "27.31.0"
+  resolved "https://registry.yarnpkg.com/netlify-cli/-/netlify-cli-27.31.0.tgz#8fa45633af630e72f28a3f4f9faa6e72d67a62d5"
+  integrity sha512-LoIqzhCe9tA6CVoM59RVvInGDt5DqW60wwybc32dDlbej4rmPN710N58pdlakyCEJwVDNyd/5rSKbvdlc2bg3g==
   dependencies:
     "@fastify/static" "^10.0.0"
     "@inquirer/prompts" "^8.7.2"
     "@netlify/ai" "^1.0.2"
-    "@netlify/api" "^15.1.7"
+    "@netlify/api" "^15.1.8"
     "@netlify/blobs" "^11.1.9"
     "@netlify/build" "^37.11.0"
     "@netlify/build-info" "^11.3.1"
