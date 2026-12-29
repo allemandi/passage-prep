@@ -1390,6 +1390,11 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
+"@netlify/access-dev@^0.1.1":
+  version "0.1.1"
+  resolved "https://registry.yarnpkg.com/@netlify/access-dev/-/access-dev-0.1.1.tgz#7a7bab7973b0d8a1eb3a69ec4021a2497d09f496"
+  integrity sha512-AkgywujNVGb+mkp7ncHPEJ4MRk+iFFQ1LjkbO1bwuBx4XnrUJNhCXAa0GTCLY90EMemHUaUUGhWED+ZEvcBPow==
+
 "@netlify/ai@^1.0.2", "@netlify/ai@^1.0.4":
   version "1.0.4"
   resolved "https://registry.yarnpkg.com/@netlify/ai/-/ai-1.0.4.tgz#38b18eb851f4c7e345ec6f78091c31dbba7a7f77"
@@ -1397,7 +1402,7 @@
   dependencies:
     "@netlify/api" "^15.1.6"
 
-"@netlify/api@^15.1.6", "@netlify/api@^15.1.7", "@netlify/api@^15.1.8":
+"@netlify/api@^15.1.6", "@netlify/api@^15.1.8":
   version "15.1.8"
   resolved "https://registry.yarnpkg.com/@netlify/api/-/api-15.1.8.tgz#52f331215ff9637375fac2fd03224c1ef9595b3c"
   integrity sha512-4aoMblN026ngtUWO67pCBGR5/KLPcEumrDmPy8y9Sk9m3K/8ZvIhsYtbNPLaQh/t88KrMWnftMVRG8gn12NFLw==
@@ -1405,11 +1410,6 @@
     "@netlify/open-api" "^3.2.0"
     node-fetch "^3.0.0"
     picoquery "^2.5.0"
-
-"@netlify/binary-info@^1.0.0":
-  version "1.0.0"
-  resolved "https://registry.npmjs.org/@netlify/binary-info/-/binary-info-1.0.0.tgz"
-  integrity sha512-4wMPu9iN3/HL97QblBsBay3E1etIciR84izI3U+4iALY+JHCrI+a2jO0qbAZ/nxKoegypYEaiiqWXylm+/zfrw==
 
 "@netlify/blobs@11.1.13", "@netlify/blobs@^11.0.3", "@netlify/blobs@^11.1.13", "@netlify/blobs@^11.1.9":
   version "11.1.13"
@@ -1436,22 +1436,22 @@
     yaml "^2.8.0"
     yargs "^17.6.0"
 
-"@netlify/build@^37.11.0":
-  version "37.11.0"
-  resolved "https://registry.yarnpkg.com/@netlify/build/-/build-37.11.0.tgz#b6e0a42f83c89592346aac79703a2d6820bcaceb"
-  integrity sha512-E5s94TS22PGdTkKKOkMNzx7Rwf+y73GYvMOBBi9j7FUR21S4HjmRrnSR4ya8piiEGehia9lzbumTO6+r8VKTlg==
+"@netlify/build@^37.11.3":
+  version "37.11.4"
+  resolved "https://registry.yarnpkg.com/@netlify/build/-/build-37.11.4.tgz#d26058849c5708bf4e4c59eeccd65a3082e125f8"
+  integrity sha512-cnnnLvKfVaHzfpVSABtKDESozGdFin/cdD9t1rvkFCBmgfKhr3UYqmOFojRQLPlN8Fjy1YgmjB5uXdh0eiMgqw==
   dependencies:
     "@bugsnag/js" "^9.0.0"
     "@netlify/blobs" "^11.0.3"
     "@netlify/cache-utils" "^7.1.3"
-    "@netlify/config" "^25.9.0"
-    "@netlify/edge-bundler" "16.2.0"
-    "@netlify/functions-utils" "^7.1.24"
+    "@netlify/config" "^25.9.2"
+    "@netlify/edge-bundler" "16.2.2"
+    "@netlify/functions-utils" "^7.1.27"
     "@netlify/git-utils" "^7.1.1"
     "@netlify/opentelemetry-utils" "^4.0.1"
     "@netlify/plugins-list" "^6.81.12"
     "@netlify/run-utils" "^7.1.0"
-    "@netlify/zip-it-and-ship-it" "16.8.0"
+    "@netlify/zip-it-and-ship-it" "16.9.2"
     "@sindresorhus/slugify" "^2.0.0"
     ansis "^4.1.0"
     execa "^8.0.0"
@@ -1497,12 +1497,12 @@
   dependencies:
     "@netlify/runtime-utils" "3.1.0"
 
-"@netlify/config@^25.6.1", "@netlify/config@^25.9.0":
-  version "25.9.0"
-  resolved "https://registry.yarnpkg.com/@netlify/config/-/config-25.9.0.tgz#d9a996fca2aa8ee11f61b103c470336bb16f37e4"
-  integrity sha512-xSkkYlyjwSVNxkxlvRtG1MXiZSV/c6g+goSbp5rQBTtB5eYXlaz6GXlTft2UXlVfZ783MZ+RlK9IRPSLEaYojg==
+"@netlify/config@^25.6.1", "@netlify/config@^25.9.1", "@netlify/config@^25.9.2":
+  version "25.9.2"
+  resolved "https://registry.yarnpkg.com/@netlify/config/-/config-25.9.2.tgz#96c53e1489310ec1c3eb88a212161779d7b29dc6"
+  integrity sha512-MDZ7tX1Wje2Vihfpdo2DXbp5kaTFolJXmjNe61M+SvOCXgYe+cJOqZ7YVe/zNlbHfbIXirJhHCZih29sHxdoaA==
   dependencies:
-    "@netlify/api" "^15.1.7"
+    "@netlify/api" "^15.1.8"
     "@netlify/headers-parser" "^10.1.1"
     "@netlify/redirect-parser" "^16.1.1"
     cron-parser "^5.0.0"
@@ -1567,10 +1567,10 @@
     "@netlify/static" "4.0.1"
     ulid "^3.0.0"
 
-"@netlify/edge-bundler@16.2.0", "@netlify/edge-bundler@^16.2.0":
-  version "16.2.0"
-  resolved "https://registry.yarnpkg.com/@netlify/edge-bundler/-/edge-bundler-16.2.0.tgz#80c68eafd3dfeeaac7db3bce2ecddbf66884d65a"
-  integrity sha512-9o7WJS+bDYfuGnKHuRIfzoT4nbf+0rJuFv/P4OtiYx1pWfgVGVHo1ht7eYUngz82swtNZ8mzIpRoTO5U1so9FA==
+"@netlify/edge-bundler@16.2.2", "@netlify/edge-bundler@^16.2.0", "@netlify/edge-bundler@^16.2.1":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@netlify/edge-bundler/-/edge-bundler-16.2.2.tgz#d9e5522aab6041b918154ad98df263f285da3c0d"
+  integrity sha512-ovdDDHfFbdZgQVGjTAZDAuG7x6XdG8wV1LmjVTjbQtsg1pWv+Cm1uvrG7/SGLa1mw5Uju7gvBJh7Bv9bBzrP2Q==
   dependencies:
     "@import-maps/resolve" "^2.0.0"
     acorn "^8.15.0"
@@ -1581,11 +1581,11 @@
     esbuild "0.28.1"
     execa "^8.0.0"
     find-up "^7.0.0"
+    modern-tar "~0.8.5"
     node-stream-zip "^1.15.0"
     p-retry "^6.0.0"
     parse-imports "^2.2.1"
     semver "^7.3.8"
-    tar "^7.5.12"
     urlpattern-polyfill "8.0.2"
 
 "@netlify/edge-functions-bootstrap@2.16.0":
@@ -1593,10 +1593,10 @@
   resolved "https://registry.npmjs.org/@netlify/edge-functions-bootstrap/-/edge-functions-bootstrap-2.16.0.tgz"
   integrity sha512-v8QQihSbBHj3JxtJsHoepXALpNumD9M7egHoc8z62FYl5it34dWczkaJoFFopEyhiBVKi4K/n0ZYpdzwfujd6g==
 
-"@netlify/edge-functions-bootstrap@^3.2.0":
-  version "3.2.0"
-  resolved "https://registry.yarnpkg.com/@netlify/edge-functions-bootstrap/-/edge-functions-bootstrap-3.2.0.tgz#bab303228d7d55493cacf59eecf2d9cda9762ebe"
-  integrity sha512-j1xNt9DLG3l2m5lfkJfF1cTmof9sLp9v60kvB8+PORTqg4ngzCmfA4dxJHAibGbcjOT8kECG4oxmcEfET7FFag==
+"@netlify/edge-functions-bootstrap@^4.1.0":
+  version "4.2.0"
+  resolved "https://registry.yarnpkg.com/@netlify/edge-functions-bootstrap/-/edge-functions-bootstrap-4.2.0.tgz#751f9bf60e7496dc1664cb0e205674c995032649"
+  integrity sha512-P1Jqlh9eGsfERRhch8uHCxZ6KksrwTT2R/3Tcfs+7LRdAgKQkbu82E+fbSUS2H/uoXB+Q80jQRkFEhqzG+OpyQ==
 
 "@netlify/edge-functions-dev@2.0.13":
   version "2.0.13"
@@ -1643,12 +1643,12 @@
     source-map-support "^0.5.21"
     yauzl "^3.4.0"
 
-"@netlify/functions-utils@^7.1.24":
-  version "7.1.24"
-  resolved "https://registry.yarnpkg.com/@netlify/functions-utils/-/functions-utils-7.1.24.tgz#279e4e277b1725fe7e2418555de6b404b5e2eb07"
-  integrity sha512-C9JWVIxoATQQa88KaGjBYhe1xuD/runHbcSdEsJfb0zzXARsY54SeuMRaMYqnmjqPG1n/7zc4OBhXUIxFGi/sQ==
+"@netlify/functions-utils@^7.1.27":
+  version "7.1.27"
+  resolved "https://registry.yarnpkg.com/@netlify/functions-utils/-/functions-utils-7.1.27.tgz#126f38ada2265b52e32974241d8be52ea6e43248"
+  integrity sha512-uNcZTFIBfr4gWLl4vytAhLNZROAgY2yOuxlCkpYKxnXs3reR8O3T8w9nutKOkxAW2DwgqSuMG/ETuIgbsgIXbw==
   dependencies:
-    "@netlify/zip-it-and-ship-it" "16.8.0"
+    "@netlify/zip-it-and-ship-it" "16.9.2"
     junk "^4.0.0"
 
 "@netlify/functions@7.0.0":
@@ -1854,10 +1854,10 @@
     "@netlify/serverless-functions-api" "^2.21.2"
     get-port "^7.1.0"
 
-"@netlify/serverless-functions-api@2.24.0":
-  version "2.24.0"
-  resolved "https://registry.yarnpkg.com/@netlify/serverless-functions-api/-/serverless-functions-api-2.24.0.tgz#7c79aada4c07ad6340265535404ef41b89faa4c4"
-  integrity sha512-wDmDnoHVvgDSZTMURUOtqOnsr6SJdWc2DGXtZFRlDau3vC8pgOFxjelS8WBI4TRo8T2eCyjvC0P1E20uL7VU8w==
+"@netlify/serverless-functions-api@2.33.0":
+  version "2.33.0"
+  resolved "https://registry.yarnpkg.com/@netlify/serverless-functions-api/-/serverless-functions-api-2.33.0.tgz#7bafbea103cd15c163174962493acb6c73192d50"
+  integrity sha512-X8rUob67mNc75FOKzGLCvWtHDbhqtFwY7D5CbMS3o7tOp0SvZvqkvrigaTT8LsSl70lAZlGfTPm6sODwy3dXog==
   dependencies:
     "@netlify/types" "^2.8.0"
 
@@ -1890,39 +1890,31 @@
   resolved "https://registry.yarnpkg.com/@netlify/types/-/types-2.8.0.tgz#50832cc34ee6173d1c9efb35b09b84b17df603cc"
   integrity sha512-8/g0Pt6y6wXj5Ia5eeYLiXhRfWeqZXGXpGFeCiiQdUOem+FPtXdA4+YdGxqzWc7D0AvptKSO01KGeeVWHSu8Kg==
 
-"@netlify/zip-it-and-ship-it@16.8.0", "@netlify/zip-it-and-ship-it@^16.6.0", "@netlify/zip-it-and-ship-it@^16.7.0":
-  version "16.8.0"
-  resolved "https://registry.yarnpkg.com/@netlify/zip-it-and-ship-it/-/zip-it-and-ship-it-16.8.0.tgz#eb3df200d84f2494486355043b6d5809bc1c0f0c"
-  integrity sha512-JRXjX3WvZE5r0/O++ZdndOKEEr3B/aOT15fymcbU8k63n7LGxd8McRk2+2zAMqQfMCyKl257DdJ3WjXfGkUaYA==
+"@netlify/zip-it-and-ship-it@16.9.2", "@netlify/zip-it-and-ship-it@^16.6.0", "@netlify/zip-it-and-ship-it@^16.9.1":
+  version "16.9.2"
+  resolved "https://registry.yarnpkg.com/@netlify/zip-it-and-ship-it/-/zip-it-and-ship-it-16.9.2.tgz#320bf8436ded35c400a0c994957804b92704efc8"
+  integrity sha512-IgyM9CpkOAAn8c5jcz5WHZI0XTDkuY1WuTiT/HjiFBs82GDD6HbaEa6PgiJhxlUA34CBV7VSQ3xNetswcqJ27A==
   dependencies:
     "@babel/parser" "^7.22.5"
     "@babel/types" "^7.28.5"
-    "@netlify/binary-info" "^1.0.0"
-    "@netlify/serverless-functions-api" "2.24.0"
+    "@netlify/serverless-functions-api" "2.33.0"
     "@opentelemetry/api" "~1.9.0"
     "@vercel/nft" "1.3.1"
     archiver "^8.0.0"
     common-path-prefix "^3.0.0"
-    copy-file "^11.0.0"
     es-module-lexer "^1.0.0"
     esbuild "0.28.1"
     execa "^8.0.0"
     fast-glob "^3.3.3"
-    filter-obj "^6.0.0"
     find-up "^7.0.0"
-    is-path-inside "^4.0.0"
     junk "^4.0.0"
-    locate-path "^7.0.0"
-    merge-options "^3.0.4"
     minimatch "^10.2.4"
     normalize-path "^3.0.0"
     p-map "^7.0.0"
-    path-exists "^5.0.0"
     precinct "^12.0.0"
     require-package-name "^2.0.1"
     resolve "^2.0.0-next.1"
     semver "^7.3.8"
-    tmp-promise "^3.0.2"
     toml "^5.0.0"
     unixify "^1.0.0"
     urlpattern-polyfill "8.0.2"
@@ -2217,10 +2209,10 @@
   resolved "https://registry.yarnpkg.com/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.6.0.tgz#cf3f16705472555ec482106d1e4e72a772de7d9b"
   integrity sha512-LQWydeQypYkdXkFeOVqhzvqajAsiVGaUdwOSa4lojwYv17SNCpelIPhLeTiZt3suqe8SEk1toilbAw77g3pRAw==
 
-"@rolldown/pluginutils@^1.0.0", "@rolldown/pluginutils@^1.1.1":
-  version "1.1.1"
-  resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.1.1.tgz#bdb13954851dc43ef5b03992618e0ed5e03c0598"
-  integrity sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==
+"@rolldown/pluginutils@^1.0.0", "@rolldown/pluginutils@^1.1.2":
+  version "1.1.2"
+  resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.1.2.tgz#938f93995261db0ba95104e81a6e3524b6eb5697"
+  integrity sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==
 
 "@rollup/pluginutils@^5.1.3":
   version "5.3.0"
@@ -2614,12 +2606,12 @@
     picomatch "^4.0.2"
     resolve-from "^5.0.0"
 
-"@vitejs/plugin-react@^6.3.1":
-  version "6.3.1"
-  resolved "https://registry.yarnpkg.com/@vitejs/plugin-react/-/plugin-react-6.3.1.tgz#987684f5726f6054544359514706ef8e0041e2a8"
-  integrity sha512-kYc/mQZ8hnpFXNJXdrbm6kUbLya+V+Q5o3V2j06tR+4lVSyY9Pgx0eBw+eYTVseNUiMY2hr/3PM/EHVOYNKuHw==
+"@vitejs/plugin-react@^6.4.0":
+  version "6.4.0"
+  resolved "https://registry.yarnpkg.com/@vitejs/plugin-react/-/plugin-react-6.4.0.tgz#27d944edb260c97a193e9fd683ab0fc6d178d032"
+  integrity sha512-U2On1kEbvl6L9okr8m5FMTwYmw/FWRStnoiDDJ0LrQFX7MlwliwaauD8xlBwCRGc+GcqqNdymcKd0fdDpAnbfw==
   dependencies:
-    "@rolldown/pluginutils" "^1.1.1"
+    "@rolldown/pluginutils" "^1.1.2"
 
 "@vitest/mocker@5.1.2":
   version "5.1.2"
@@ -3632,14 +3624,6 @@ cookie@^2.0.0, cookie@^2.0.2:
   version "2.0.2"
   resolved "https://registry.yarnpkg.com/cookie/-/cookie-2.0.2.tgz#b2bedc2ea3bd858df56dbbed1d82c24a77a9471b"
   integrity sha512-SL0cVuEdETEp7pN0FuZb01toc3vnODEfVUCooxG1SJN0yIirh7JMb9X9bvfCFf0vzzbT68RdbKDHYTiWy7a7iw==
-
-copy-file@^11.0.0:
-  version "11.1.0"
-  resolved "https://registry.npmjs.org/copy-file/-/copy-file-11.1.0.tgz"
-  integrity sha512-X8XDzyvYaA6msMyAM575CUoygY5b44QzLcGRKsK3MFmXcOvQa518dNPLsKYwkYsn72g3EiW+LE0ytd/FlqWmyw==
-  dependencies:
-    graceful-fs "^4.2.11"
-    p-event "^6.0.0"
 
 core-util-is@~1.0.0:
   version "1.0.3"
@@ -4738,11 +4722,6 @@ fill-range@^7.1.1:
   dependencies:
     to-regex-range "^5.0.1"
 
-filter-obj@^6.0.0:
-  version "6.1.0"
-  resolved "https://registry.npmjs.org/filter-obj/-/filter-obj-6.1.0.tgz"
-  integrity sha512-xdMtCAODmPloU9qtmPcdBV9Kd27NtMse+4ayThxqIHUES5Z2S6bGpap5PpdmNM56ub7y3i1eyr+vJJIIgWGKmA==
-
 finalhandler@^2.1.0:
   version "2.1.1"
   resolved "https://registry.npmjs.org/finalhandler/-/finalhandler-2.1.1.tgz"
@@ -5558,11 +5537,6 @@ is-path-inside@^4.0.0:
   resolved "https://registry.npmjs.org/is-path-inside/-/is-path-inside-4.0.0.tgz"
   integrity sha512-lJJV/5dYS+RcL8uQdBDW9c9uWFLLBNRyFhnAKXw5tVqLlKZ4RMGZKv+YQ/IA3OhD+RpbJa1LLFM1FQPGyIXvOA==
 
-is-plain-obj@^2.1.0:
-  version "2.1.0"
-  resolved "https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-2.1.0.tgz"
-  integrity sha512-YWnfyRwxL/+SsrWYfOpUtz5b3YD+nyfkHvjbcanzk8zgyO4ASD67uVMRt8k5bM4lLMDnXfriRhOpemw+NfT1eA==
-
 is-plain-obj@^4.1.0:
   version "4.1.0"
   resolved "https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz"
@@ -6024,7 +5998,7 @@ locate-path@^6.0.0:
   dependencies:
     p-locate "^5.0.0"
 
-locate-path@^7.0.0, locate-path@^7.2.0:
+locate-path@^7.2.0:
   version "7.2.0"
   resolved "https://registry.npmjs.org/locate-path/-/locate-path-7.2.0.tgz"
   integrity sha512-gvVijfZvn7R+2qyPX8mAuKcFGDf6Nc61GdvGafQsHL0sBIxfKzA+usWn4GFC/bk+QdwPUD4kWFJLhElipq+0VA==
@@ -6146,10 +6120,10 @@ lru-cache@^5.1.1:
   dependencies:
     yallist "^3.0.2"
 
-lucide-react@^1.94.0:
-  version "1.94.0"
-  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.94.0.tgz#caad09e1a1573d03412303ef6a62585cf6cf78d1"
-  integrity sha512-24k8ZpNKUwjFWDVjNwywaE6Do7tWZNidqAk2oRWxvRd8u6xVOnmrcqUHpnwAJey76Kv3HHGZb0F/doLvuunJSQ==
+lucide-react@^1.96.0:
+  version "1.96.0"
+  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.96.0.tgz#8cd01588090c192d6e20dd360fd2e6c5805b16f6"
+  integrity sha512-ctA7nWIg+xWPGZZDZbvoQuwelmaE0jFLu4NDujKRCLvIH49gV7K/IC0ed+B45YeKo3Gxkd7cEnbups/9k07hhw==
 
 luxon@^3.7.2:
   version "3.7.2"
@@ -6229,13 +6203,6 @@ merge-descriptors@^2.0.0:
   version "2.0.0"
   resolved "https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-2.0.0.tgz"
   integrity sha512-Snk314V5ayFLhp3fkUREub6WtjBfPdCPY1Ln8/8munuLuiYhsABgBVWsozAG+MWMbVEvcdcpbi9R7ww22l9Q3g==
-
-merge-options@^3.0.4:
-  version "3.0.4"
-  resolved "https://registry.npmjs.org/merge-options/-/merge-options-3.0.4.tgz"
-  integrity sha512-2Sug1+knBjkaMsMgf1ctR1Ujx+Ayku4EdJN4Z+C2+JzoeF7A3OZ9KM2GY0CpQS51NR61LTurMJrRKPhSs3ZRTQ==
-  dependencies:
-    is-plain-obj "^2.1.0"
 
 merge-stream@^2.0.0:
   version "2.0.0"
@@ -6339,10 +6306,10 @@ minizlib@^3.1.0:
   dependencies:
     minipass "^7.1.2"
 
-modern-tar@^0.8.0:
-  version "0.8.4"
-  resolved "https://registry.yarnpkg.com/modern-tar/-/modern-tar-0.8.4.tgz#25d2de2f522250012f33a3b366400b49741f6b8e"
-  integrity sha512-gN54ddmyzEg10orwZ2u4OOv+bjpMWdIl5jIkodK97bMq8QBSL5c0D7YX0lT1Ooz+99S7+PvFbnxzdjgHo1r41g==
+modern-tar@^0.8.0, modern-tar@~0.8.5:
+  version "0.8.7"
+  resolved "https://registry.yarnpkg.com/modern-tar/-/modern-tar-0.8.7.tgz#17851bd0bd3999c1a41ac1625e98ac8faef5ff6e"
+  integrity sha512-q17gyzLiCw2wf/Rcl5c3EA5ynB2hOHb5+qMpbaILOQBaTiBx9bumfXC5sMk0wQrVoLtlBhW77dJTnLArlczsGg==
 
 module-definition@^6.0.1:
   version "6.0.1"
@@ -6480,31 +6447,32 @@ negotiator@^1.0.0:
   resolved "https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz"
   integrity sha512-8Ofs/AUQh8MaEcrlq5xOX0CQ9ypTF5dl78mjlMNfOK08fzpgTHQRQPBxcPlEtIw0yRpws+Zo/3r+5WRby7u3Gg==
 
-netlify-cli@^27.31.0:
-  version "27.31.0"
-  resolved "https://registry.yarnpkg.com/netlify-cli/-/netlify-cli-27.31.0.tgz#8fa45633af630e72f28a3f4f9faa6e72d67a62d5"
-  integrity sha512-LoIqzhCe9tA6CVoM59RVvInGDt5DqW60wwybc32dDlbej4rmPN710N58pdlakyCEJwVDNyd/5rSKbvdlc2bg3g==
+netlify-cli@^27.33.0:
+  version "27.33.0"
+  resolved "https://registry.yarnpkg.com/netlify-cli/-/netlify-cli-27.33.0.tgz#e4b690a276a1f0280f728f8b2ab69376c3fed9e5"
+  integrity sha512-hlxGDa81UR2cweKNPGqijhSqFUuNqTp56r0XJJqAq0wAv5YfsOjMPXLNBFGJCJ0ZIpHKSJDquHA2ZJrNdlFD3A==
   dependencies:
     "@fastify/static" "^10.0.0"
     "@inquirer/prompts" "^8.7.2"
+    "@netlify/access-dev" "^0.1.1"
     "@netlify/ai" "^1.0.2"
     "@netlify/api" "^15.1.8"
     "@netlify/blobs" "^11.1.9"
-    "@netlify/build" "^37.11.0"
+    "@netlify/build" "^37.11.3"
     "@netlify/build-info" "^11.3.1"
-    "@netlify/config" "^25.9.0"
+    "@netlify/config" "^25.9.1"
     "@netlify/dev" "^5.2.6"
     "@netlify/dev-utils" "^6.1.1"
-    "@netlify/edge-bundler" "^16.2.0"
+    "@netlify/edge-bundler" "^16.2.1"
     "@netlify/edge-functions" "^4.0.3"
-    "@netlify/edge-functions-bootstrap" "^3.2.0"
+    "@netlify/edge-functions-bootstrap" "^4.1.0"
     "@netlify/headers-parser" "^10.1.1"
     "@netlify/images" "^2.0.5"
     "@netlify/local-functions-proxy" "^2.0.3"
     "@netlify/redirect-matcher" "^0.7.0"
     "@netlify/redirect-parser" "^16.1.1"
     "@netlify/server-dev" "^0.1.11"
-    "@netlify/zip-it-and-ship-it" "^16.7.0"
+    "@netlify/zip-it-and-ship-it" "^16.9.1"
     "@opentelemetry/api" "~1.9.0"
     "@pnpm/tabtab" "^0.5.4"
     ansi-escapes "^7.3.0"
@@ -6867,13 +6835,6 @@ own-keys@^1.0.1:
     object-keys "^1.1.1"
     safe-push-apply "^1.0.0"
 
-p-event@^6.0.0:
-  version "6.0.1"
-  resolved "https://registry.npmjs.org/p-event/-/p-event-6.0.1.tgz"
-  integrity sha512-Q6Bekk5wpzW5qIyUP4gdMEujObYstZl6DMMOSenwBvV0BlE5LkDwkjs5yHbZmdCEq2o4RJx4tE1vwxFVf2FG1w==
-  dependencies:
-    p-timeout "^6.1.2"
-
 p-filter@^4.1.0:
   version "4.1.0"
   resolved "https://registry.npmjs.org/p-filter/-/p-filter-4.1.0.tgz"
@@ -6922,11 +6883,6 @@ p-retry@^6.0.0:
     "@types/retry" "0.12.2"
     is-network-error "^1.0.0"
     retry "^0.13.1"
-
-p-timeout@^6.1.2:
-  version "6.1.4"
-  resolved "https://registry.npmjs.org/p-timeout/-/p-timeout-6.1.4.tgz"
-  integrity sha512-MyIV3ZA/PmyBN/ud8vV9XzwTrNtR4jFrObymZYnZqMmW0zA8Z17vnT0rBgFE/TlohB+YCHqXMgZzb3Csp49vqg==
 
 p-wait-for@^6.0.0:
   version "6.0.0"
@@ -8472,7 +8428,7 @@ tar-stream@^3.0.0:
     fast-fifo "^1.2.0"
     streamx "^2.15.0"
 
-tar@^7.4.0, tar@^7.5.12:
+tar@^7.4.0:
   version "7.5.20"
   resolved "https://registry.yarnpkg.com/tar/-/tar-7.5.20.tgz#37a65aa911cbd69864002e14bf8a926a5551e240"
   integrity sha512-9FcyK4PA6+WbzlTM9WhQm6vB5W7cP7dUiPsv1g7YDwEQnQ1CGpK3MGlKk/ITVWMk05kHZuBhmVhiv8LZoy/PFQ==
@@ -8572,18 +8528,6 @@ tldts@^7.0.5:
   integrity sha512-keinCnPbwXEUG3ilrWQZU+CqcTTzHq9m2HhoUP2l7Xmi8l1LuijAXLpAJ5zRW+ifKTNscs4NdCkfkDCBYm352w==
   dependencies:
     tldts-core "^7.0.25"
-
-tmp-promise@^3.0.2:
-  version "3.0.3"
-  resolved "https://registry.npmjs.org/tmp-promise/-/tmp-promise-3.0.3.tgz"
-  integrity sha512-RwM7MoPojPxsOBYnyd2hy0bxtIlVrihNs9pj5SUvY8Zz1sQcQG2tG1hSr8PDxfgEB8RNKDhqbIlroIarSNDNsQ==
-  dependencies:
-    tmp "^0.2.0"
-
-tmp@^0.2.0:
-  version "0.2.7"
-  resolved "https://registry.yarnpkg.com/tmp/-/tmp-0.2.7.tgz#26f4db11d1601ce8012dcb8a798ece1c06a99059"
-  integrity sha512-e0votIpp4Uo2AJYSzVHV6xCcawuiez3DzqDAbrTc3YxBkplN6e+dM13ZeIcZnDg/QpSuU2zfZ3rzwY8ukEnaXw==
 
 to-regex-range@^5.0.1:
   version "5.0.1"
